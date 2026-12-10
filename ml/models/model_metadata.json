@@ -1,0 +1,54 @@
+{
+  "model_name": "XGBoost",
+  "features": [
+    "vibration_rms",
+    "temperature_motor",
+    "current",
+    "rpm"
+  ],
+  "feature_order": [
+    "vibration_rms",
+    "temperature_motor",
+    "current",
+    "rpm"
+  ],
+  "target": "failure_within_24h",
+  "classes": [
+    "Normal",
+    "Failure"
+  ],
+  "class_mapping": {
+    "0": "Normal",
+    "1": "Failure"
+  },
+  "preprocessing": {
+    "missing_values": "SimpleImputer(strategy='median') fitted on training set only",
+    "scaling": "None (tree-based model does not require feature scaling)",
+    "pipeline_steps": [
+      "imputer",
+      "model"
+    ]
+  },
+  "training_date": "2026-12-10T08:11:28.337205+00:00",
+  "datasets_used": [
+    "predictive_maintenance_v3.csv"
+  ],
+  "datasets_evaluated": [
+    "predictive_maintenance_v3.csv",
+    "simulated_iiot_dataset.csv"
+  ],
+  "datasets_excluded": [
+    {
+      "dataset": "petrochemical_advanced_data.csv",
+      "reason": "Excluded: no valid failure target column found (and missing 3/4 hardware features: ['temperature_motor', 'current', 'rpm'])."
+    }
+  ],
+  "train_samples": 19233,
+  "test_samples": 4809,
+  "metrics": {
+    "accuracy": 0.9597,
+    "precision": 0.8648,
+    "recall": 0.8624,
+    "f1_score": 0.8636
+  }
+}

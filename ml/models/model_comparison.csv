@@ -1,0 +1,9 @@
+dataset,model,accuracy,precision,recall,f1_score
+predictive_maintenance_v3.csv,Logistic Regression,0.8921,0.7383,0.4199,0.5354
+predictive_maintenance_v3.csv,Decision Tree,0.9436,0.8058,0.816,0.8109
+predictive_maintenance_v3.csv,Random Forest,0.9565,0.8578,0.8469,0.8523
+predictive_maintenance_v3.csv,XGBoost,0.9597,0.8648,0.8624,0.8636
+simulated_iiot_dataset.csv,Logistic Regression,0.84,0.0,0.0,0.0
+simulated_iiot_dataset.csv,Decision Tree,0.745,0.2121,0.2188,0.2154
+simulated_iiot_dataset.csv,Random Forest,0.835,0.4286,0.0938,0.1538
+simulated_iiot_dataset.csv,XGBoost,0.845,0.5385,0.2188,0.3111
